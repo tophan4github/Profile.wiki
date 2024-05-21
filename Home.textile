@@ -14,46 +14,41 @@ Software Engineer
 Professional Summary:
 DevOps engineer with twelve + years of experience in designing, implementing, and managing complex infrastructures. Proficient in multiple DevOps tools and techniques and knowledgeable in infrastructure automation and configuration management.
 
-Experience with iac in Terraform, ansible 
-Experience in CI/CD pipeline Azure DevOps (ADO), Jenkins and GitLab.
-Good Understanding of AWS services EC2, Amazon S3, AWS Cloud Watch, and many more.
-Experience in supporting Terraform enterprise, Sentinel and network in cloud
-Good experience in automating operational task and end to end CI/CD pipeline
-Good understanding of network services on cloud including VPCs, subnets and firewalls
-Good understanding of managing AKS cluster, writing deployment manifest file, secret management using Hashicorp vault and helm chart.
-Understanding of network security principles and experience implementing network policies, network security groups, and secure communication within AKS clusters.
-Good working experience on ADO YAML release pipeline.
-Have working experience on repositories like Azure Repos and GitHub
-Having good experience technical leadership in major incident investigation and change management activities
-Ability to work under pressure and part of multi-cultural team
-Good working experience on Application Release and Deployment
-Have strong experience in production support and manage applications end to end
-Implemented Docker on the production side and worked on Docker images, containers, and deployed web applications
-Have experience in building various applications using Jenkins
-Automate the build flow Continuous Integration and Continuous Delivery using Azure DevOps, Jenkins and GitLab pipeline as code
-Have strong experience in automating various tasks and user requirement using Shell Script
+•	Experience with iac in Terraform, ansible 
+•	Experience in CI/CD pipeline Azure DevOps (ADO), Jenkins and GitLab.
+•	Good Understanding of AWS services EC2, Amazon S3, AWS Cloud Watch, and many more.
+•	Experience in supporting Terraform enterprise, Sentinel and network in cloud
+•	Good experience in automating operational task and end to end CI/CD pipeline
+•	Good understanding of network services on cloud including VPCs, subnets and firewalls
+•	Good understanding of managing AKS cluster, writing deployment manifest file, secret management using Hashicorp vault and helm chart.
+•	Understanding of network security principles and experience implementing network policies, network security groups, and secure communication within AKS clusters.
+•	Good working experience on ADO YAML release pipeline.
+•	Have working experience on repositories like Azure Repos and GitHub
+•	Having good experience technical leadership in major incident investigation and change management activities
+•	Ability to work under pressure and part of multi-cultural team
+•	Good working experience on Application Release and Deployment
+•	Have strong experience in production support and manage applications end to end
+•	Implemented Docker on the production side and worked on Docker images, containers, and deployed web applications
+•	Have experience in building various applications using Jenkins
+•	Automate the build flow Continuous Integration and Continuous Delivery using Azure DevOps, Jenkins and GitLab pipeline as code
+•	Have strong experience in automating various tasks and user requirement using Shell Script
 
 Technical Skills:
-Scripting Languages:	Shell Script, Groovy, python
-Operating Systems: UNIX, Linux
-Tools: GitLab, Azure DevOps, Jenkins, Jfrog, Jira, Build tool Maven, Vault.
-Database: PostgreSQL 
-Web/App Servers: Apache, Tomcat. 
-SCM Tools: GIT, GitHub, Azure Repo
-Deployment Tools: Jenkins, GitLab, Azure DevOps
-Virtualization: Virtual Box 
-Cloud Computing: AWS, GCP, Azure (Multi cloud environment)
-Container Platform: AKS, k8s (Kubernetes)
-Monitoring Tool: AWS Cloud Watch, Grafana
-Automation Tool: Terraform
+•	Scripting Languages:	Shell Script, Groovy, python
+•	Operating Systems: UNIX, Linux
+•	Tools: GitLab, Azure DevOps, Jenkins, Jfrog, Jira, Build tool Maven, Vault.
+•	Database: PostgreSQL 
+•	Web/App Servers: Apache, Tomcat. 
+•	SCM Tools: GIT, GitHub, Azure Repo
+•	Deployment Tools: Jenkins, GitLab, Azure DevOps
+•	Virtualization: Virtual Box 
+•	Cloud Computing: AWS, GCP, Azure (Multi cloud environment)
+•	Container Platform: AKS, k8s (Kubernetes)
+•	Monitoring Tool: AWS Cloud Watch, Grafana
+•	Automation Tool: Terraform
 
 Education:
-Masters of Computer Application in 2009
-
-
-
-
-
+•	Masters of Computer Application in 2009
 
 
 
@@ -141,7 +136,6 @@ Responsibilities:
 •	Involved in executing IMS test scenarios
 •	Involved in regression and functional testing for each software release
 •	Involve in executing protocol regression testing scenarios for each new build
-
 
 
 
